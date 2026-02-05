@@ -1,3 +1,4 @@
+
 rootProject.name = "karta-sample"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
@@ -34,3 +35,4 @@ plugins {
 }
 
 include(":composeApp")
+

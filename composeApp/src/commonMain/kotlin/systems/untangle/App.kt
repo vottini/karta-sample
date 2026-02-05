@@ -97,7 +97,7 @@ val aeroporto = listOf(
 	Coordinates(-20.242743, -40.280783)
 )
 
-val smapsServer = TileServer("http://localhost:9070/tile/{zoom}/{x}/{y}")
+val smapsServer = TileServer("http://localhost:9080/tile/{zoom}/{x}/{y}")
 val googleSatelliteServer = TileServer("https://mt0.google.com/vt/lyrs=s&x={x}&y={y}&z={zoom}")
 
 val openStreetMapServer = TileServer(
@@ -130,7 +130,7 @@ data class PointOfInterest(
 
 @Composable
 fun App() {
-	val tileServer = remember { mutableStateOf(streets) }
+	val tileServer = remember { mutableStateOf(bathymetry) }
 	val createdPins = remember { mutableStateListOf<PointOfInterest>() }
 	val movableCreatedPins = remember { mutableStateListOf<PointOfInterest>() }
 	val createdCircles = remember { mutableStateListOf<PointOfInterest>() }
