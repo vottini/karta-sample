@@ -1,4 +1,4 @@
-package systems.untangle
+package systems.untangle.karta.sample
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

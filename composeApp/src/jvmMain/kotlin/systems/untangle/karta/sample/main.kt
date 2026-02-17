@@ -1,8 +1,7 @@
-package systems.untangle
+package systems.untangle.karta.sample
 
 import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.application
-import systems.untangle.App
 
 fun main() = application {
     Window(
